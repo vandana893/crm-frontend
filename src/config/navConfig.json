@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Home",
+    "path": "/dashboard",
+    "icon": "Home",
+    "roles": ["admin", "employee"]
+  },
+  {
+    "name": "Leads",
+    "path": "/leads",
+    "icon": "Users",
+    "roles": ["admin", "employee"]
+  },
+  {
+    "name": "Configuration",
+    "path": "/configuration",
+    "icon": "Settings",
+    "roles": ["admin"]
+  },
+  {
+    "name": "Calling",
+    "path": "/calling",
+    "icon": "PhoneCall",
+    "roles": ["admin"]
+  },
+  {
+    "name": "Internal Mailing",
+    "path": "/internalmailing",
+    "icon": "Mail",
+    "roles": ["admin", "employee"],
+    "subItems": [
+      { "name": "Compose", "path": "/internalmailing/compose" },
+      { "name": "Inbox", "path": "/internalmailing/inbox" },
+      { "name": "Sent Mail", "path": "/internalmailing/sent" },
+      { "name": "Groups", "path": "/internalmailing/groups" },
+      { "name": "Folder", "path": "/internalmailing/folder" }
+    ]
+  },
+  {
+    "name": "Chatting",
+    "path": "/chatting",
+    "icon": "MessageSquare",
+    "roles": ["admin"]
+  },
+  {
+    "name": "Reports",
+    "path": "/reports",
+    "icon": "FileText",
+    "roles": ["admin"],
+    "subItems": [
+      { "name": "Work", "path": "/reports/work" },
+      { "name": "Employee Leads", "path": "/reports/employee-leads" },
+      { "name": "All Leads", "path": "/reports/all-leads" },
+      { "name": "Lead Source", "path": "/reports/lead-source" }
+    ]
+  },
+  {
+    "name": "Notice Board",
+    "path": "/noticeboard",
+    "icon": "ClipboardList",
+    "roles": ["admin", "employee"]
+  }
+]
